@@ -1,0 +1,20 @@
+# GitHub Utilities Dependencies
+# Core GitHub API library
+PyGithub>=1.59.0
+
+# HTTP requests library for API calls
+requests>=2.31.0
+
+# Optional: Enhanced CLI functionality
+click>=8.1.0
+
+# Optional: Configuration file handling
+pyyaml>=6.0
+
+# Optional: Rich console output (for future enhancements)
+rich>=13.0.0
+
+# Development dependencies (optional)
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0

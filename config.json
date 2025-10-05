@@ -1,0 +1,115 @@
+{
+  "github_token_env": "GITHUB_TOKEN",
+  "github_username_env": "GITHUB_USERNAME",
+  "default_output_dir": "./output",
+  "default_repos_dir": "./repos",
+  "utilities": {
+    "analyzer": {
+      "name": "Repository Analyzer",
+      "description": "Analyze all GitHub repositories for a user",
+      "script_path": "repo_analyzer/github_repository_analyzer.py",
+      "function": "analyze_repositories"
+    },
+    "fork_updater": {
+      "name": "Fork Updater",
+      "description": "Update all forked repositories with upstream changes",
+      "script_path": "fork_updater/github_forks_updater.py",
+      "class": "ForkUpdater",
+      "method": "update_all_forks"
+    },
+    "fork_updater_multithread": {
+      "name": "Multi-Threaded Fork Updater",
+      "description": "Update all forked repositories with upstream changes using concurrent processing",
+      "script_path": "fork_updater_multithread/github_forks_updater_mt.py",
+      "class": "MultiThreadedForkUpdater",
+      "method": "update_all_forks"
+    },
+    "html_reporter": {
+      "name": "HTML Repository Reporter",
+      "description": "Generate comprehensive HTML report of all repositories",
+      "script_path": "html_reporter/github_html_reporter.py",
+      "function": "generate_html_report"
+    },
+    "topic_searcher": {
+      "name": "Topic Repository Searcher",
+      "description": "Search for popular repositories by topic and generate HTML report",
+      "script_path": "topic_searcher/github_topic_searcher.py",
+      "function": "search_repositories_by_topic"
+    },
+    "contributor_searcher": {
+      "name": "Topic Contributor Searcher",
+      "description": "Search for top contributors by topic and generate HTML report",
+      "script_path": "contributor_searcher/github_contributor_searcher.py",
+      "function": "search_contributors_by_topic"
+    },
+    "org_analyzer": {
+      "name": "Organization/User Repository Analyzer",
+      "description": "Analyze all repositories for any GitHub organization or user, highlighting most starred and forked",
+      "script_path": "org_analyzer/github_org_analyzer.py",
+      "function": "analyze_organization"
+    },
+    "fork_downloader": {
+      "name": "GitHub Fork Downloader",
+      "description": "Download all forked repositories that are missing locally to a specified directory",
+      "script_path": "fork_downloader/github_fork_downloader.py",
+      "function": "download_missing_forks"
+    },
+    "repo_cloner": {
+      "name": "GitHub Repository Cloner",
+      "description": "List all your repositories, check which exist locally, and clone missing ones",
+      "script_path": "repo_cloner/github_repo_cloner.py",
+      "function": "clone_missing_repositories"
+    },
+    "visibility_updater": {
+      "name": "Repository Visibility Updater",
+      "description": "Update repository visibility (private/public) for owned or forked repositories",
+      "script_path": "visibility_updater/github_visibility_updater.py",
+      "function": "update_repository_visibility"
+    },
+    "stars_followers": {
+      "name": "Stars & Followers Analyzer",
+      "description": "Analyze starred repositories and followed contributors with detailed statistics and HTML report",
+      "script_path": "stars_followers/github_stars_followers.py",
+      "function": "analyze_stars_and_followers"
+    },
+    "following_repos": {
+      "name": "Following Repositories Analyzer",
+      "description": "List all repositories from users and organizations you follow with detailed information and filtering",
+      "script_path": "following_repos/github_following_repos.py",
+      "function": "analyze_following_repositories"
+    },
+    "list_forks": {
+      "name": "Forked Repositories Lister",
+      "description": "List all forked repositories with their parent information (Markdown/HTML report)",
+      "script_path": "list_forks/github_list_forks.py",
+      "function": "list_forks"
+    },
+    "online_fork_sync": {
+      "name": "Online Fork Sync",
+      "description": "Sync all forked repositories with upstream using GitHub API (no cloning)",
+      "script_path": "online_fork_sync/github_online_fork_sync.py",
+      "class": "OnlineForkSync",
+      "method": "sync_all_forks"
+    },
+    "fork_repositories": {
+      "name": "Repository Forker",
+      "description": "Fork GitHub repositories using API from single repo, URL, or file list (JSON/text)",
+      "script_path": "fork_repositories/github_fork_repositories.py",
+      "function": "fork_repositories"
+    },
+    "delete_forks": {
+      "name": "Delete Forked Repositories",
+      "description": "⚠️ CAUTION: Permanently delete forked repositories (ONLY forks, never owned repos)",
+      "script_path": "delete_forks/github_delete_forks.py",
+      "function": "delete_forks"
+    }
+  },
+  "settings": {
+    "enable_colored_output": true,
+    "verbose_logging": false,
+    "auto_create_directories": true,
+    "backup_before_updates": false,
+    "max_concurrent_operations": 5,
+    "api_rate_limit_delay": 1.0
+  }
+}
